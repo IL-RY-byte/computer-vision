@@ -1,0 +1,44 @@
+# датасети (великі, генеруються скриптами)
+dataset/
+dataset_hard/
+dataset_ultra/
+dataset_ultra_aug/
+dataset_extreme/
+negative_dataset/
+
+# ваги моделей
+*.pt
+
+# 3D-модель, текстури та HDRI (бінарні файли)
+source/
+textures/
+hdri/
+
+# відео
+*.mp4
+*.avi
+*.mkv
+*.mov
+
+# результати навчання
+runs/
+
+# згенеровані файли звітів
+plots/
+lab_report.docx
+
+# логи Colab
+results.md
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
